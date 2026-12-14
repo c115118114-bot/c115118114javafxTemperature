@@ -43,6 +43,7 @@
 ### 使用指令列
 ```bash
 mvn clean javafx:run
+```
 
 ## 作者
 資管一甲 黃芊諭
