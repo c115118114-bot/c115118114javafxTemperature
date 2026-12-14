@@ -1,0 +1,84 @@
+.root {
+    -fx-background-color: #000000;
+    -fx-font-family: "Microsoft JhengHei", sans-serif;
+}
+
+
+.label {
+    -fx-text-fill: #FFFFFF;
+}
+
+#resultBox .label {
+    -fx-text-fill: #111111;
+}
+
+#mainCard {
+    -fx-background-color: #333333;
+    -fx-border-width: 0px;
+    -fx-background-radius: 12px;
+    -fx-padding: 18px;
+    -fx-effect:
+        dropshadow(gaussian, rgba(255, 255, 255, 0.45), 14, 0.05, -3, -3),
+innershadow(gaussian, rgba(0, 0, 0, 0.55), 10, 0.05, 0, 0);
+}
+
+/* 換算按鈕 */
+#convertButton {
+    -fx-background-color: #FF7F50;
+    -fx-background-insets: 0;
+    -fx-background-radius: 6px;
+    -fx-padding: 9px 17px;
+    -fx-text-fill: #333333;
+    -fx-cursor: hand;
+    -fx-effect: none;
+}
+
+#convertButton:hover {
+    -fx-background-color: #333333, #e87349;
+    -fx-background-insets: 0, 1;
+    -fx-background-radius: 8px, 6px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 160, 122, 0.75), 14, 0.06, 0, 0);
+}
+
+/* 結果框 */
+#resultBox {
+    -fx-background-color: rgba(255, 255, 255, 0.78);
+    -fx-border-color: #78909c;
+    -fx-border-width: 1px;
+    -fx-border-radius: 8px;
+    -fx-background-radius: 8px;
+    -fx-padding: 12px;
+}
+
+/* 熱 */
+#resultBox.box-hot {
+    -fx-background-color: linear-gradient(to right, rgba(255, 138, 101, 0.85), rgba(229, 57, 53, 0.75));
+    -fx-border-color: #e57373;
+}
+
+/* 冷 */
+#resultBox.box-cold {
+    -fx-background-color: linear-gradient(to right, rgba(129, 212, 250, 0.85), rgba(25, 118, 210, 0.75));
+    -fx-border-color: #64b5f6;
+}
+
+#mainCard #resultBox.box-error {
+    -fx-background-color:
+        #ffd900,
+        #111111,
+        rgba(255, 217, 0, 1);
+    -fx-background-insets: 0, 3, 6;
+    -fx-background-radius: 10px, 8px, 6px;
+    -fx-border-width: 0px;
+}
+
+#mainCard #resultBox.box-error:hover {
+    -fx-background-color:
+        #ffd900,
+        #111111,
+        rgba(219, 178, 0, 1);
+    -fx-background-insets: 0, 3, 6;
+    -fx-background-radius: 10px, 8px, 6px;
+    -fx-border-width: 0px;
+    -fx-effect: dropshadow(gaussian, rgba(255, 214, 0, 0.55), 18, 0.08, 0, 0);
+}
